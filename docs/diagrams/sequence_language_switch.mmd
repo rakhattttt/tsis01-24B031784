@@ -1,0 +1,24 @@
+%% Sequence: a visitor switches the language (US-02, AC-03, AC-04)
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser (page HTML)
+  participant I as i18n.js
+  participant D as translations.js (dictionary)
+  participant S as localStorage
+  V->>B: open education.html
+  B->>I: DOMContentLoaded
+  I->>I: pick language: ?lang= > saved > browser > en
+  I->>S: getItem("lang") (wrapped in try/catch)
+  S-->>I: "ru" or null
+  I->>D: TRANSLATIONS[lang]
+  I->>B: replace text of [data-i18n], attributes, <title>, meta description
+  I->>B: set <html lang>, aria-pressed on buttons, ?lang on nav links
+  V->>B: click button data-testid="lang-kk"
+  B->>I: click handler setLanguage("kk")
+  I->>S: setItem("lang","kk")
+  I->>D: TRANSLATIONS.kk
+  I->>B: re-render texts, <html lang="kk">, URL ?lang=kk (history.replaceState)
+  B-->>V: same page, same scroll position, now in Kazakh
+  V->>B: click nav link "Байланыс" (contact.html?lang=kk)
+  B->>I: DOMContentLoaded on new page
+  I-->>V: contact page opens in Kazakh

@@ -1,1 +1,39 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Home page shows a short introduction, a photo or avatar with alt text and a clearly visible language selector (KK, RU, EN)",high,1
+FR-02,FR,,"Language buttons with data-testid lang-kk, lang-ru and lang-en appear on every main page and translate all visible text, buttons, validation messages and page metadata",high,1
+FR-03,FR,,"Switching language updates <html lang>, the page title and meta description without leaving the current page",high,1
+FR-04,FR,,"Education section shows KBTU, the major and the previous high school",high,1
+FR-05,FR,,Subjects section lists completed subjects with short accurate descriptions,high,1
+FR-06,FR,,"Activities section shows hobbies, achievements and extracurricular activities",medium,1
+FR-07,FR,,Projects section shows projects or evidence of skills with safe HTTPS links only,high,1
+FR-08,FR,,Plans section describes future study and career plans,medium,1
+FR-09,FR,,Contact page offers professional links and a contact form that opens the visitor's e-mail app (mailto) and a short privacy statement,high,1
+FR-10,FR,,"Content blocks are marked with data-section: intro, education, subjects, activities, projects, plans, contact, privacy",high,1
+FR-11,FR,,The chosen language is kept when moving between pages and on the next visit,medium,2
+FR-12,FR,,"On screens narrower than 760 px a menu button (data-testid menu) opens and closes the navigation",medium,2
+FR-13,FR,,An unknown URL shows a translated 404 page with a link back to Home,low,2
+NFR-01,NFR,,"Responsiveness: layout works from 320 px to 1920 px, with no horizontal scrolling at 375 px",high,1
+NFR-02,NFR,,"Usability: every page is reachable from the navigation in one click, the current page is highlighted and the language bar is visible without scrolling",medium,1
+NFR-03,NFR,,"Accessibility: every image has alt text, headings are in order, a skip link exists, all controls work by keyboard with a visible focus outline and text contrast is at least 4.5:1",high,1
+NFR-04,NFR,,"Privacy: no phone number, home address, student ID, grades, documents or private photos are published; the form stores and sends nothing to a server",high,1
+NFR-05,NFR,,"Security: HTTPS only, no http:// assets, no third-party scripts or CDNs, no secrets in the repository, rel=noopener on external links, security headers in .htaccess",high,1
+NFR-06,NFR,,"Performance: each page is under 200 KB in total and Lighthouse mobile performance is at least 90",medium,2
+NFR-07,NFR,,"Maintainability: plain HTML/CSS/vanilla JS without a build step, all translated text in one dictionary file, shared header/footer structure documented in AGENTS.md",medium,1
+NFR-08,NFR,,"Compatibility and encoding: every page declares <meta charset=utf-8>, a viewport meta tag and a meaningful title, and Kazakh letters (ә, ғ, қ, ң, ө, ұ, ү, һ, і) render in Chromium, Firefox and WebKit",high,1
+US-01,US,FR-02,"As a Russian- or Kazakh-speaking visitor, I want to switch the site to my language so that I can read it comfortably",high,1
+US-02,US,FR-04,"As a teacher, I want to see the university, major, school and completed subjects quickly so that I can check the education requirement",high,1
+US-03,US,FR-07,"As a recruiter, I want to see projects and activities so that I can judge real skills",high,1
+US-04,US,FR-09,"As a visitor, I want to send a message without seeing private data so that I can contact Rakhat safely",high,1
+US-05,US,FR-12,"As a mobile visitor, I want a compact menu so that I can navigate on a 375 px screen",medium,2
+US-06,US,FR-11,"As a returning visitor, I want my language choice remembered between pages and visits so that I do not pick it again",medium,2
+US-07,US,NFR-03,"As a keyboard or screen reader user, I want to reach every link and control so that I can use the site without a mouse",medium,2
+AC-01,AC,US-01,"Given the home page in English, When I press RU, Then all visible text is Russian and <html lang> is ru",high,1
+AC-02,AC,US-01,"Given any main page, When I press KK, Then the title, navigation, headings and buttons are Kazakh and <html lang> is kk",high,1
+AC-03,AC,US-02,"Given the home page, When I choose Education in the navigation, Then the education block shows KBTU, the major and the previous high school, and the subjects block lists completed subjects",high,1
+AC-04,AC,US-03,"Given the Activities page, When I read it, Then I see hobbies, achievements, activities and projects, and every external link is HTTPS and opens without error",high,1
+AC-05,AC,US-04,"Given the contact form, When I submit it with an empty name or an invalid e-mail, Then an error message in the current language appears next to the field and nothing is sent",high,1
+AC-06,AC,US-04,"Given the contact form with valid data, When I press Send, Then my e-mail app opens with the message prefilled, and the page shows no phone number or address",high,1
+AC-07,AC,US-05,"Given a 375 px wide screen, When I tap the menu button, Then the navigation opens, aria-expanded is true and the page has no horizontal scroll",medium,2
+AC-08,AC,US-06,"Given I chose Kazakh on the home page, When I open another page or reload, Then that page opens in Kazakh",medium,2
+AC-09,AC,US-07,"Given any page, When I use only the Tab key, Then a skip link appears first, every control is reachable with a visible focus outline, and Enter activates it",medium,2
+AC-10,AC,US-01,"Given an unknown URL, When it opens, Then a 404 page in the chosen language links back to Home",low,2

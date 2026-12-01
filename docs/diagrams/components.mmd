@@ -1,0 +1,28 @@
+%% Component diagram of the static site (no server code, no database)
+flowchart LR
+  subgraph Browser
+    subgraph Pages["HTML pages (structure + English fallback text)"]
+      P1[index.html]
+      P2[education.html]
+      P3[activities.html]
+      P4[contact.html]
+      P5[404.html]
+    end
+    CSS["css/style.css<br/>layout, theme, animations"]
+    I18N["js/i18n.js<br/>language detection, setLanguage(),<br/>applyTranslations()"]
+    DICT["js/translations.js<br/>TRANSLATIONS = {kk, ru, en}<br/>(content only)"]
+    UI["js/main.js<br/>mobile menu, active link,<br/>reveal animation"]
+    FORM["js/contact.js<br/>validation, mailto: link"]
+    LS[("localStorage<br/>key: lang")]
+    IMG["img/avatar.svg, favicon.svg"]
+  end
+  HOST["InfinityFree static hosting<br/>htdocs/ over HTTPS<br/>.htaccess (security headers, 404)"]
+  MAIL["Visitor's own e-mail app<br/>(mailto:)"]
+  Pages --> CSS
+  Pages --> I18N --> DICT
+  I18N --> LS
+  Pages --> UI
+  P4 --> FORM --> MAIL
+  FORM --> I18N
+  Pages --> IMG
+  HOST -. serves .-> Pages

@@ -1,0 +1,13 @@
+%% Sitemap of the TSIS #01 personal website (src/)
+flowchart TD
+  H["Home<br/>index.html<br/>[intro] [plans]"]
+  E["Education<br/>education.html<br/>[education] [subjects]"]
+  A["Activities & projects<br/>activities.html<br/>[activities] [projects]"]
+  C["Contact<br/>contact.html<br/>[contact] [privacy]"]
+  N404["404.html<br/>not found page"]
+  H --- E
+  H --- A
+  H --- C
+  E --- A
+  A --- C
+  L(["Language bar on every page:<br/>KK / RU / EN"]) -.-> H & E & A & C & N404
