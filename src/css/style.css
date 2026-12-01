@@ -353,11 +353,17 @@ main {
 }
 
 @media (min-width: 760px) {
+  /* DOM order is brand, tools, nav (so Tab reaches the opened mobile menu
+     right after the menu button); on wide screens the nav is shown before the tools. */
   .site-nav,
   .js .site-nav {
     display: block;
-    order: 0;
+    order: 1;
     flex-basis: auto;
+  }
+
+  .header-tools {
+    order: 2;
   }
 
   .nav-list {

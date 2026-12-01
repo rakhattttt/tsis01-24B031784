@@ -18,7 +18,9 @@ test('T-15 security headers: HTML has content-security-policy and x-content-type
   expect((res.headers()['content-type'] || '').toLowerCase()).toContain('text/html');
 
   const headers = res.headers();
-  expect(headers['content-security-policy'], 'Content-Security-Policy header').toBeTruthy();
+  const csp = headers['content-security-policy'] || '';
+  expect(csp, 'CSP allows only own files').toContain("default-src 'self'");
+  expect(csp, 'CSP blocks plugins').toContain("object-src 'none'");
   expect((headers['x-content-type-options'] || '').toLowerCase(), 'X-Content-Type-Options header').toBe('nosniff');
 
   const httpUrl = url.replace(/^https:\/\//, 'http://');

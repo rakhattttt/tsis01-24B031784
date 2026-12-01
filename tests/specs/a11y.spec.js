@@ -85,3 +85,18 @@ test('T-12 meta: charset utf-8, viewport, non-empty title, img alt and exactly o
     });
   }
 });
+
+test('T-17 AC-09 mobile menu: after opening it with the keyboard, the next Tab reaches the first nav link', async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== 'mobile', 'The menu button exists only below 760 px.');
+  // Review finding F-01: the nav used to come before the menu button in the DOM,
+  // so Tab jumped from the open menu to the footer.
+  for (const path of ['index.html', 'education.html', 'activities.html', 'contact.html']) {
+    await page.goto(`/${path}`);
+    expect(await tabTo(page, 'menu'), `menu button reachable with Tab on ${path}`).toBe(true);
+    await page.keyboard.press('Enter');
+    await expect(page.getByTestId('menu')).toHaveAttribute('aria-expanded', 'true');
+    await page.keyboard.press('Tab');
+    const first = page.locator('#site-nav a').first();
+    await expect(first, `first nav link focused after the menu button on ${path}`).toBeFocused();
+  }
+});

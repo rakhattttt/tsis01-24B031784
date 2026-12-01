@@ -119,10 +119,7 @@ test('T-08 AC-08 KK chosen on home is kept after clicking Education and after re
 });
 
 test('T-10 AC-10 unknown URL returns the 404 page in Russian with a link to Home', async ({ page }) => {
-  test.skip(
-    !process.env.BASE_URL,
-    'Needs the deployed Apache host (set BASE_URL): python3 -m http.server ignores .htaccess, so ErrorDocument 404 /404.html is not applied locally.'
-  );
+  // Runs locally too: tests/serve.py answers unknown URLs with 404.html like ErrorDocument in .htaccess.
 
   const response = await page.goto('/no-such-page.html?lang=ru');
   expect(response, 'navigation response').not.toBeNull();

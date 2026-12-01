@@ -45,7 +45,7 @@ module.exports = defineConfig({
   webServer: BASE_URL
     ? undefined
     : {
-        command: 'python3 -m http.server 8080 -d ../src',
+        command: 'python3 serve.py 8080',
         url: 'http://localhost:8080/index.html',
         reuseExistingServer: !process.env.CI,
         timeout: 30_000,

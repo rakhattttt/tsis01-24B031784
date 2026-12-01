@@ -38,16 +38,21 @@ src/
   css/style.css     one stylesheet, CSS custom properties, mobile-first
   js/translations.js  TRANSLATIONS = {kk, ru, en}: all text, nothing else
   js/i18n.js        language detection and switching, t(key)
-  js/main.js        mobile menu, current-page highlight, reveal animation
+  js/main.js        mobile menu, current-page highlight, reveal animation, two easter eggs
+                    (3 clicks on the avatar: pixel heart; Konami code: pixel coins)
   js/contact.js     form validation and mailto: link
   img/avatar.svg, img/favicon.svg
+  img/pixel-frame.svg, pixel-gamepad.svg, pixel-star.svg, pixel-coin.svg, pixel-heart.svg
+                    hand-coded pixel-art decorations (CSS backgrounds, aria-hidden)
 ```
+
+The visual style is a light "8-bit" theme (added in iteration 2, AI exchange 5): stepped pixel borders, "press start" buttons that move 2 px down when pressed, a pixel avatar frame, a gamepad sprite next to the name and a decorative XP bar. Text stays in the system font for readability, and every animation is switched off under `prefers-reduced-motion`.
 
 Each page has the same skeleton: skip link, header (brand, navigation, language buttons, menu button), `<main id="main">` with one `<h1>` and the content blocks marked with `data-section`, and a footer with the privacy link. Content (the dictionary) is separate from structure (HTML) and presentation (CSS).
 
 ## Navigation
 
-- Four links in the header on every page; the current page is marked with `aria-current="page"` and highlighted.
+- Four links in the header on every page. In the HTML the navigation comes after the language and menu buttons (so that Tab goes from the menu button straight into the opened menu); CSS shows it before them on wide screens; the current page is marked with `aria-current="page"` and highlighted.
 - Home has three "quick link" cards to the other pages; the footer links to the privacy statement.
 - Below 760 px the menu button toggles the navigation and its `aria-expanded` state; Escape closes it.
 - A skip link ("Skip to main content") is the first Tab stop.
@@ -63,7 +68,7 @@ Each page has the same skeleton: skip link, header (brand, navigation, language 
 
 ## Storage
 
-- `localStorage` key `lang` with the value `kk`, `ru` or `en`. Nothing else is stored, no cookies are set.
+- `localStorage` key `lang` with the value `kk`, `ru` or `en`. Nothing else is stored and the site's own code sets no cookies. The free host may add one technical anti-bot cookie (see `06_deployment.md`).
 - The contact form keeps nothing: the message exists only in the visitor's e-mail app after they press Send.
 - Source files are stored in the public GitHub repository (with full history) and the release is tagged `v1.0`; the hosted copy can be restored from the repository at any time.
 

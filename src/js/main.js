@@ -59,6 +59,8 @@
   }
 
   function highlightCurrentLink() {
+    /* The 404 page is not one of the nav pages, so nothing is marked as current. */
+    if (document.body.getAttribute('data-page') === '404') return;
     var current = fileName(window.location.pathname);
     var links = document.querySelectorAll('.site-nav a');
     for (var i = 0; i < links.length; i++) {

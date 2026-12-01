@@ -111,6 +111,8 @@ test('T-04 AC-04 activities page: activities and projects are not empty; externa
       })
   );
   test.info().annotations.push({ type: 'external-links', description: `${external.length} external link(s) on activities.html` });
+  // Review finding F-02: the check must not pass on an empty list.
+  expect(external.length, 'activities.html links to at least one project over HTTPS').toBeGreaterThanOrEqual(1);
   for (const link of external) {
     expect(link.href, 'external link uses https://').toMatch(/^https:\/\//);
     expect(link.rel.split(/\s+/), `rel of ${link.href}`).toContain('noopener');

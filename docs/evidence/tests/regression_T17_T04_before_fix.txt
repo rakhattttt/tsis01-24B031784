@@ -1,0 +1,8 @@
+  ✘  1 [desktop] › specs/content.spec.js:88:1 › T-04 AC-04 activities page: activities and projects are not empty; external links are https with rel=noopener (261ms)
+  ✘  4 [mobile] › specs/content.spec.js:88:1 › T-04 AC-04 activities page: activities and projects are not empty; external links are https with rel=noopener (181ms)
+  ✘  3 [mobile] › specs/a11y.spec.js:89:1 › T-17 AC-09 mobile menu: after opening it with the keyboard, the next Tab reaches the first nav link (5.2s)
+    Error: activities.html links to at least one project over HTTPS
+    test-results/content-T-04-AC-04-activit-b7c2f-are-https-with-rel-noopener-desktop/test-failed-1.png
+    Error: first nav link focused after the menu button on index.html
+    expect(locator).toBeFocused() failed
+    test-results/a11y-T-17-AC-09-mobile-men-b8cdc--reaches-the-first-nav-link-mobile/test-failed-1.png
