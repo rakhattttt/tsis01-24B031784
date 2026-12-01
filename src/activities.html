@@ -49,25 +49,24 @@
   <main id="main" class="container" tabindex="-1">
     <section class="panel reveal" data-section="activities" aria-labelledby="activities-title">
       <h1 id="activities-title" data-i18n="act.title">Activities</h1>
-      <p data-i18n="act.intro">Hobbies, achievements and extracurricular activities.</p>
+      <p data-i18n="act.intro">What I do outside class.</p>
       <div class="card-grid">
         <section class="card" aria-labelledby="hobbies-title">
           <h2 id="hobbies-title" class="h3" data-i18n="act.hobbies.title">Hobbies</h2>
           <ul class="plain-list">
-            <li><span class="ph" data-i18n="act.hobbies.item">[Hobby]: [one sentence about it]</span></li>
+            <li data-i18n="act.hobbies.h1">Reading philosophy</li>
+            <li data-i18n="act.hobbies.h2">Playing basketball</li>
+            <li data-i18n="act.hobbies.h3">Playing the dombra and singing</li>
+            <li data-i18n="act.hobbies.h4">Making games and playing them</li>
           </ul>
         </section>
         <section class="card" aria-labelledby="achievements-title">
           <h2 id="achievements-title" class="h3" data-i18n="act.achievements.title">Achievements</h2>
-          <ul class="plain-list">
-            <li><span class="ph" data-i18n="act.achievements.item">[Achievement, year]</span></li>
-          </ul>
+          <p data-i18n="act.achievements.text">I do not chase awards or competitions. The results I can show are the projects below.</p>
         </section>
         <section class="card" aria-labelledby="extra-title">
           <h2 id="extra-title" class="h3" data-i18n="act.extra.title">Extracurricular activities</h2>
-          <ul class="plain-list">
-            <li><span class="ph" data-i18n="act.extra.item">[Club, event or volunteering]: [your role]</span></li>
-          </ul>
+          <p data-i18n="act.extra.text">I am not in any clubs at the moment. My time outside class goes to music, sport and making games.</p>
         </section>
       </div>
     </section>
@@ -80,12 +79,17 @@
           <h3 data-i18n="projects.site.title">Personal website (this site)</h3>
           <p data-i18n="projects.site.text">A static website in Kazakh, Russian and English. Built with HTML, CSS and vanilla JavaScript in the Software Engineering course at KBTU (Fall 2026).</p>
           <p class="tags"><span class="visually-hidden" data-i18n="projects.tech">Technologies</span> <span class="tag">HTML</span> <span class="tag">CSS</span> <span class="tag">JavaScript</span></p>
-          <p><span class="ph" data-i18n="projects.site.link">[HTTPS link to the source code]</span></p>
         </li>
         <li class="card">
-          <h3><span class="ph" data-i18n="projects.p2.title">[Project 2]</span></h3>
-          <p><span class="ph" data-i18n="projects.p2.text">[1–2 sentences: what the project does, your role, technologies]</span></p>
-          <p><span class="ph" data-i18n="projects.p2.link">[HTTPS link to the project]</span></p>
+          <h3 data-i18n="projects.p2.title">Smart Campus room booking checker</h3>
+          <p data-i18n="projects.p2.text">A course project built over several Software Engineering assignments: a web page that checks whether a campus room can be booked for a chosen time, with room filters, automated tests and a second version built in Node-RED.</p>
+          <p class="tags"><span class="tag">JavaScript</span> <span class="tag">Vitest</span> <span class="tag">Playwright</span> <span class="tag">Node-RED</span></p>
+          <p class="muted" data-i18n="projects.p2.note">The code was submitted as coursework and is not published yet.</p>
+        </li>
+        <li class="card">
+          <h3 data-i18n="projects.p3.title">Game experiments</h3>
+          <p data-i18n="projects.p3.text">Small games I make in my free time in Unreal Engine, to learn how gameplay, levels and game logic are built.</p>
+          <p class="tags"><span class="tag">Unreal Engine</span></p>
         </li>
       </ul>
     </section>
