@@ -1,5 +1,6 @@
 // @ts-check
 const { test, expect } = require('@playwright/test');
+const vm = require('vm');
 
 const ALL_PAGES = ['index.html', 'education.html', 'activities.html', 'contact.html', '404.html'];
 const SECTIONS = ['intro', 'education', 'subjects', 'activities', 'projects', 'plans', 'contact', 'privacy'];
@@ -12,7 +13,13 @@ async function openNavIfCollapsed(page) {
   }
 }
 
-test('T-03 AC-03 education page shows KBTU, Information Systems, Shymkent and at least 4 subjects', async ({ page }) => {
+/**
+ * AC-03 check, shared by the JavaScript-on and JavaScript-off runs of T-03.
+ * With JavaScript on, i18n.js overwrites every [data-i18n] element with TRANSLATIONS[lang][key],
+ * so that run only proves the dictionary is right. The JavaScript-off run checks the English
+ * text written in the HTML itself, which is what visitors without JavaScript (and crawlers) get.
+ */
+async function checkEducationPage(page) {
   // AC-03: start on Home and choose Education in the navigation.
   await page.goto('/index.html');
   await openNavIfCollapsed(page);
@@ -33,6 +40,49 @@ test('T-03 AC-03 education page shows KBTU, Information Systems, Shymkent and at
   for (const text of await items.allInnerTexts()) {
     expect(text.trim().length, `subject item "${text.trim()}" has a name and description`).toBeGreaterThan(10);
   }
+}
+
+test('T-03 AC-03 education page shows KBTU, Information Systems, Shymkent and at least 4 subjects', async ({ page }) => {
+  await checkEducationPage(page);
+});
+
+test.describe('JavaScript disabled', () => {
+  test.use({ javaScriptEnabled: false });
+
+  test('T-03 AC-03 education page shows KBTU, Information Systems, Shymkent and at least 4 subjects (no JavaScript)', async ({ page }) => {
+    await checkEducationPage(page);
+  });
+
+  test('T-16 HTML fallback text equals the en dictionary', async ({ page, request }) => {
+    // Load TRANSLATIONS from the served translations.js (works for local and BASE_URL runs).
+    const response = await request.get('/js/translations.js');
+    expect(response.ok(), 'GET /js/translations.js').toBeTruthy();
+    const sandbox = { window: {} };
+    vm.runInNewContext(await response.text(), sandbox, { filename: 'translations.js' });
+    const en = sandbox.window.TRANSLATIONS && sandbox.window.TRANSLATIONS.en;
+    expect(en, 'TRANSLATIONS.en is defined').toBeTruthy();
+
+    // HTML whitespace collapses when rendered; a no-break space (U+00A0) is kept on purpose.
+    const norm = (s) => String(s).replace(/[ \t\n\r\f]+/g, ' ').trim();
+
+    const mismatches = [];
+    let checked = 0;
+    for (const path of ALL_PAGES) {
+      await page.goto(`/${path}`);
+      const items = await page.locator('[data-i18n]').evaluateAll((els) =>
+        els.map((e) => ({ key: e.getAttribute('data-i18n') || '', text: e.textContent || '' }))
+      );
+      for (const { key, text } of items) {
+        checked++;
+        const hasKey = Object.prototype.hasOwnProperty.call(en, key);
+        const dict = hasKey ? norm(en[key]) : '(key missing in TRANSLATIONS.en)';
+        if (!hasKey || norm(text) !== dict) mismatches.push({ file: path, key, html: norm(text), dictionary: dict });
+      }
+    }
+    test.info().annotations.push({ type: 'data-i18n checked', description: `${checked} element(s) on ${ALL_PAGES.length} pages` });
+    expect(checked, 'pages contain [data-i18n] elements').toBeGreaterThan(0);
+    expect(mismatches, 'raw HTML text of [data-i18n] elements that differs from TRANSLATIONS.en').toEqual([]);
+  });
 });
 
 test('T-04 AC-04 activities page: activities and projects are not empty; external links are https with rel=noopener', async ({ page }) => {
