@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.404.title">Page not found — Rakhat Zhenisbek</title>
+  <meta name="description" content="The requested page was not found. Go back to the home page." data-i18n-attr="content:meta.404.description">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/translations.js" defer></script>
+  <script src="/js/i18n.js" defer></script>
+  <script src="/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/index.html">
+        <span class="brand-mark" aria-hidden="true">RZ</span>
+        <span class="brand-name">Rakhat Zhenisbek</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+        <ul class="nav-list">
+          <li><a href="/index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="/education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="/activities.html" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="/contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.group">
+          <button type="button" class="lang-btn" data-lang="kk" data-testid="lang-kk" lang="kk" title="Қазақша" aria-pressed="false">KK</button>
+          <button type="button" class="lang-btn" data-lang="ru" data-testid="lang-ru" lang="ru" title="Русский" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn" data-lang="en" data-testid="lang-en" lang="en" title="English" aria-pressed="true">EN</button>
+        </div>
+        <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span class="menu-label" data-i18n="menu.label">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <section class="panel not-found reveal" aria-labelledby="nf-title">
+      <p class="nf-code" aria-hidden="true">404</p>
+      <h1 id="nf-title" data-i18n="nf.title">Page not found</h1>
+      <p data-i18n="nf.text">The page you are looking for does not exist or has been moved.</p>
+      <p><a class="btn btn-primary" href="/index.html" data-i18n="nf.home">Back to Home</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Rakhat Zhenisbek</p>
+      <p><a href="/contact.html#privacy" data-i18n="footer.privacy">Privacy</a></p>
+      <p data-i18n="footer.ai">Built with AI assistance, reviewed by me</p>
+    </div>
+  </footer>
+</body>
+</html>

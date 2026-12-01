@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.home.title">Rakhat Zhenisbek — personal website</title>
+  <meta name="description" content="Personal website of Rakhat Zhenisbek: studies at Kazakh-British Technical University (KBTU) in Almaty, projects and contact." data-i18n-attr="content:meta.home.description">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/translations.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">RZ</span>
+        <span class="brand-name">Rakhat Zhenisbek</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="nav.home" aria-current="page">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="activities.html" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.group">
+          <button type="button" class="lang-btn" data-lang="kk" data-testid="lang-kk" lang="kk" title="Қазақша" aria-pressed="false">KK</button>
+          <button type="button" class="lang-btn" data-lang="ru" data-testid="lang-ru" lang="ru" title="Русский" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn" data-lang="en" data-testid="lang-en" lang="en" title="English" aria-pressed="true">EN</button>
+        </div>
+        <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span class="menu-label" data-i18n="menu.label">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <section class="hero reveal" data-section="intro" aria-labelledby="intro-title">
+      <img class="avatar" src="img/avatar.svg" width="160" height="160" alt="Avatar with the initials RZ" data-i18n-attr="alt:intro.avatarAlt">
+      <div class="hero-text">
+        <h1 id="intro-title">Rakhat Zhenisbek</h1>
+        <p class="lead" data-i18n="intro.role">I study at Kazakh-British Technical University (KBTU) in Almaty.</p>
+        <p><span class="ph" data-i18n="intro.text">[2–3 sentences about yourself: your major, year of study and main interests]</span></p>
+        <p data-i18n="intro.course">This website is built in the Software Engineering course (Fall 2026).</p>
+        <p class="actions">
+          <a class="btn btn-primary" href="education.html" data-i18n="intro.ctaEducation">My education</a>
+          <a class="btn" href="contact.html" data-i18n="intro.ctaContact">Contact me</a>
+        </p>
+      </div>
+    </section>
+
+    <div class="split">
+      <section class="panel reveal" data-section="plans" aria-labelledby="plans-title">
+        <h2 id="plans-title" data-i18n="plans.title">Future plans</h2>
+        <h3 data-i18n="plans.study.title">Study</h3>
+        <p><span class="ph" data-i18n="plans.study.text">[Your study plans: courses, specialisation, internship, etc.]</span></p>
+        <h3 data-i18n="plans.career.title">Career</h3>
+        <p><span class="ph" data-i18n="plans.career.text">[Your career plans: field, role or goal]</span></p>
+      </section>
+
+      <section class="panel reveal" aria-labelledby="links-title">
+        <h2 id="links-title" data-i18n="links.title">Quick links</h2>
+        <ul class="card-list">
+          <li class="link-card">
+            <a href="education.html" data-i18n="nav.education">Education</a>
+            <p data-i18n="links.education">University, major, school and completed subjects</p>
+          </li>
+          <li class="link-card">
+            <a href="activities.html" data-i18n="nav.activities">Activities</a>
+            <p data-i18n="links.activities">Hobbies, achievements, extracurricular activities and projects</p>
+          </li>
+          <li class="link-card">
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
+            <p data-i18n="links.contact">Contact form, professional links and privacy statement</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Rakhat Zhenisbek</p>
+      <p><a href="contact.html#privacy" data-i18n="footer.privacy">Privacy</a></p>
+      <p data-i18n="footer.ai">Built with AI assistance, reviewed by me</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+# .htaccess for Apache (InfinityFree htdocs/)
+
+# No directory listing; index.html is the start page
+Options -Indexes
+DirectoryIndex index.html
+
+# Custom 404 page (uses root-relative paths, so it works for any missing URL)
+ErrorDocument 404 /404.html
+
+# Correct types and encoding
+AddDefaultCharset UTF-8
+AddType image/svg+xml .svg
+AddType text/javascript .js
+AddCharset UTF-8 .html .css .js .svg
+
+# Force HTTPS (InfinityFree may sit behind a proxy, so X-Forwarded-Proto is checked too)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# Security headers
+<IfModule mod_headers.c>
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), accelerometer=(), gyroscope=(), magnetometer=()"
+  Header always set X-Frame-Options "DENY"
+  Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
+

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.activities.title">Activities and projects — Rakhat Zhenisbek</title>
+  <meta name="description" content="Rakhat Zhenisbek: hobbies, achievements, extracurricular activities and projects." data-i18n-attr="content:meta.activities.description">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/translations.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">RZ</span>
+        <span class="brand-name">Rakhat Zhenisbek</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="activities.html" data-i18n="nav.activities" aria-current="page">Activities</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.group">
+          <button type="button" class="lang-btn" data-lang="kk" data-testid="lang-kk" lang="kk" title="Қазақша" aria-pressed="false">KK</button>
+          <button type="button" class="lang-btn" data-lang="ru" data-testid="lang-ru" lang="ru" title="Русский" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn" data-lang="en" data-testid="lang-en" lang="en" title="English" aria-pressed="true">EN</button>
+        </div>
+        <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span class="menu-label" data-i18n="menu.label">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <section class="panel reveal" data-section="activities" aria-labelledby="activities-title">
+      <h1 id="activities-title" data-i18n="act.title">Activities</h1>
+      <p data-i18n="act.intro">Hobbies, achievements and extracurricular activities.</p>
+      <div class="card-grid">
+        <section class="card" aria-labelledby="hobbies-title">
+          <h2 id="hobbies-title" class="h3" data-i18n="act.hobbies.title">Hobbies</h2>
+          <ul class="plain-list">
+            <li><span class="ph" data-i18n="act.hobbies.item">[Hobby]: [one sentence about it]</span></li>
+          </ul>
+        </section>
+        <section class="card" aria-labelledby="achievements-title">
+          <h2 id="achievements-title" class="h3" data-i18n="act.achievements.title">Achievements</h2>
+          <ul class="plain-list">
+            <li><span class="ph" data-i18n="act.achievements.item">[Achievement, year]</span></li>
+          </ul>
+        </section>
+        <section class="card" aria-labelledby="extra-title">
+          <h2 id="extra-title" class="h3" data-i18n="act.extra.title">Extracurricular activities</h2>
+          <ul class="plain-list">
+            <li><span class="ph" data-i18n="act.extra.item">[Club, event or volunteering]: [your role]</span></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section class="panel reveal" data-section="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
+      <p data-i18n="projects.intro">Projects that show my skills. All external links open over HTTPS only.</p>
+      <ul class="card-grid">
+        <li class="card">
+          <h3 data-i18n="projects.site.title">Personal website (this site)</h3>
+          <p data-i18n="projects.site.text">A static website in Kazakh, Russian and English. Built with HTML, CSS and vanilla JavaScript in the Software Engineering course at KBTU (Fall 2026).</p>
+          <p class="tags"><span class="visually-hidden" data-i18n="projects.tech">Technologies</span> <span class="tag">HTML</span> <span class="tag">CSS</span> <span class="tag">JavaScript</span></p>
+          <p><span class="ph" data-i18n="projects.site.link">[HTTPS link to the source code]</span></p>
+        </li>
+        <li class="card">
+          <h3><span class="ph" data-i18n="projects.p2.title">[Project 2]</span></h3>
+          <p><span class="ph" data-i18n="projects.p2.text">[1–2 sentences: what the project does, your role, technologies]</span></p>
+          <p><span class="ph" data-i18n="projects.p2.link">[HTTPS link to the project]</span></p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Rakhat Zhenisbek</p>
+      <p><a href="contact.html#privacy" data-i18n="footer.privacy">Privacy</a></p>
+      <p data-i18n="footer.ai">Built with AI assistance, reviewed by me</p>
+    </div>
+  </footer>
+</body>
+</html>
