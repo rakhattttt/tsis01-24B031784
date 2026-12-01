@@ -17,7 +17,7 @@ No build step and no dependencies are needed to run the site.
 | Task | Command |
 | --- | --- |
 | Serve locally | `python3 -m http.server 8080 -d src` then open http://localhost:8080 |
-| Automated checks (Playwright, 3 browsers) | `cd tests && npm install && npx playwright test` (set `BASE_URL=https://...` to test the deployed site) |
+| Automated checks (Playwright, Chromium, desktop 1280 px and mobile 375 px projects) | `cd tests && npm install && npx playwright test` (set `BASE_URL=https://...` to test the deployed site) |
 | Find insecure URLs | `grep -rn "http://" src/` must print nothing |
 | Check markers | `grep -c 'data-testid="lang-' src/*.html` must be 3 for every page |
 

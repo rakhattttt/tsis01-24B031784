@@ -1,0 +1,12 @@
+{
+  "name": "tsis01-site-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright end-to-end checks for the static personal website in ../src (AC-01..AC-10).",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  }
+}
