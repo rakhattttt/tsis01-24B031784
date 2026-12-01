@@ -1,2 +1,5 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/rakhattttt/tsis01-24B031784
+Release: tag v1.0 (commit SHA in 04_Demo.txt and in the submission form)
+Vibe platform project: https://github.com/rakhattttt/tsis01-24B031784/tree/main/ai
+Vibe platform: Claude Code (Anthropic), model Claude Opus 5.5, used in a claude.ai cloud session. The claude.ai sessions are private to my account, so the exact prompts and complete responses are published in the repository folder ai/ (exchange-01.md ... exchange-06.md) and in 03_AI_Evidence.pdf.
+Contents: complete source (src/), README.md, AGENTS.md (repository instructions), LICENSES.md (licence information), diagram sources (docs/diagrams/*.mmd), tests (tests/).

@@ -1,17 +1,23 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B031784",
+  "full_name": "Rakhat Zhenisbek",
+  "group": "Tue, 13 - 16",
+  "site_url": "https://r24b031784.xo.je",
+  "repo_url": "https://github.com/rakhattttt/tsis01-24B031784",
   "release_tag": "v1.0",
-  "vibe_platform": "",
-  "vibe_project_url": "",
+  "vibe_platform": "Claude Code (Anthropic)",
+  "vibe_project_url": "https://github.com/rakhattttt/tsis01-24B031784/tree/main/ai",
   "languages": [
     "kk",
     "ru",
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Automated tests run in Chromium only; Firefox and Safari were checked manually.",
+    "InfinityFree free plan shows a JavaScript bot check to new visitors and may set a technical __test cookie.",
+    "Without JavaScript the site is shown in English only.",
+    "The contact form opens the visitor's own e-mail app (mailto:); PHP mail is disabled on the free host, and very long Cyrillic messages may be cut by some mail apps.",
+    "Most of my own projects (Smart Campus, game prototypes) are not published yet, so they have no public links."
+  ]
 }
