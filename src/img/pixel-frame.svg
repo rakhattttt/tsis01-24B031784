@@ -1,0 +1,10 @@
+<svg xmlns="http&#58;//www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" shape-rendering="crispEdges">
+  <!-- Avatar frame, 40x40: stepped corners, bevel, gold rivets, scanline screen. Pixel art drawn as code; namespace written with &#58; (see avatar.svg). -->
+  <path fill="#1b2430" d="M2 0h36v1h-36zM1 1h1v1h-1zM38 1h1v1h-1zM3 3h34v1h-34zM3 4h1v32h-1zM36 4h1v32h-1zM3 36h34v1h-34zM0 2h1v36h-1zM39 2h1v36h-1zM1 38h1v1h-1zM38 38h1v1h-1zM2 39h36v1h-36z"/>
+  <path fill="#2dd4bf" d="M2 1h36v1h-36zM1 2h1v36h-1z"/>
+  <path fill="#f5b301" d="M2 2h1v1h-1zM37 2h1v1h-1zM2 37h1v1h-1zM37 37h1v1h-1z"/>
+  <path fill="#0f766e" d="M3 2h34v1h-34zM2 3h1v34h-1zM37 3h1v34h-1zM3 37h34v1h-34z"/>
+  <path fill="#0b3d39" d="M4 4h32v1h-32zM4 6h32v1h-32zM4 8h32v1h-32zM4 10h32v1h-32zM4 12h32v1h-32zM4 14h32v1h-32zM4 16h32v1h-32zM4 18h32v1h-32zM4 20h32v1h-32zM4 22h32v1h-32zM4 24h32v1h-32zM4 26h32v1h-32zM4 28h32v1h-32zM4 30h32v1h-32zM4 32h32v1h-32zM4 34h32v1h-32z"/>
+  <path fill="#0e4a45" d="M4 5h32v1h-32zM4 7h32v1h-32zM4 9h32v1h-32zM4 11h32v1h-32zM4 13h32v1h-32zM4 15h32v1h-32zM4 17h32v1h-32zM4 19h32v1h-32zM4 21h32v1h-32zM4 23h32v1h-32zM4 25h32v1h-32zM4 27h32v1h-32zM4 29h32v1h-32zM4 31h32v1h-32zM4 33h32v1h-32zM4 35h32v1h-32z"/>
+  <path fill="#115e59" d="M38 2h1v36h-1zM2 38h36v1h-36z"/>
+</svg>

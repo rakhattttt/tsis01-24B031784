@@ -1,5 +1,5 @@
 /*
- * main.js: mobile menu, current page highlight and reveal animation.
+ * main.js: mobile menu, current page highlight, reveal animation and two small easter eggs.
  * No user-facing text here; labels come from translations.js via data-i18n.
  */
 (function () {
@@ -98,10 +98,94 @@
     for (var j = 0; j < items.length; j++) observer.observe(items[j]);
   }
 
+  /*
+   * Easter eggs (decoration only, no text, nothing stored):
+   * - click or tap the home-page avatar 3 times: a pixel heart pops out of its frame;
+   * - type the Konami code (up up down down left right left right B A) on any page:
+   *   coins pop in the middle of the screen and the "RZ" badge flashes gold.
+   * Sprites are aria-hidden spans styled by CSS classes (no inline styles, CSP-safe).
+   * With prefers-reduced-motion the CSS shows them without movement; they are removed by timer.
+   */
+  var POP_MS = 1200;
+  var KONAMI = ['arrowup', 'arrowup', 'arrowdown', 'arrowdown',
+    'arrowleft', 'arrowright', 'arrowleft', 'arrowright', 'b', 'a'];
+
+  function makeSprite(kind) {
+    var sprite = document.createElement('span');
+    sprite.className = 'pop-sprite ' + kind;
+    sprite.setAttribute('aria-hidden', 'true');
+    return sprite;
+  }
+
+  function popHeart(host) {
+    var sprite = makeSprite('pop-heart');
+    host.appendChild(sprite);
+    window.setTimeout(function () {
+      if (sprite.parentNode) sprite.parentNode.removeChild(sprite);
+    }, POP_MS);
+  }
+
+  function powerUp() {
+    var root = document.documentElement;
+    if (root.classList.contains('is-powered')) return;
+    var layer = document.createElement('div');
+    layer.className = 'pixel-fx';
+    layer.setAttribute('aria-hidden', 'true');
+    for (var i = 0; i < 5; i++) layer.appendChild(makeSprite('pop-coin'));
+    document.body.appendChild(layer);
+    root.classList.add('is-powered');
+    window.setTimeout(function () {
+      root.classList.remove('is-powered');
+      if (layer.parentNode) layer.parentNode.removeChild(layer);
+    }, POP_MS + 400);
+  }
+
+  function isTyping(target) {
+    return !!(target && target.closest &&
+      target.closest('input, textarea, select, [contenteditable="true"]'));
+  }
+
+  function initEasterEggs() {
+    var avatar = document.querySelector('.hero .avatar');
+    if (avatar) {
+      var clicks = 0;
+      var resetTimer = null;
+      avatar.addEventListener('click', function () {
+        clicks += 1;
+        window.clearTimeout(resetTimer);
+        resetTimer = window.setTimeout(function () { clicks = 0; }, 1500);
+        if (clicks >= 3) {
+          clicks = 0;
+          popHeart(avatar.parentNode);
+        }
+      });
+    }
+
+    var position = 0;
+    document.addEventListener('keydown', function (event) {
+      if (isTyping(event.target)) {
+        position = 0;
+        return;
+      }
+      var key = (event.key || '').toLowerCase();
+      if (key === KONAMI[position]) {
+        position += 1;
+        if (position === KONAMI.length) {
+          position = 0;
+          powerUp();
+        }
+      } else {
+        /* "up up up ..." keeps the last two ups as a valid start. */
+        position = key === KONAMI[0] ? (position === 2 ? 2 : 1) : 0;
+      }
+    });
+  }
+
   function init() {
     initMenu();
     highlightCurrentLink();
     initReveal();
+    initEasterEggs();
   }
 
   if (document.readyState === 'loading') {
