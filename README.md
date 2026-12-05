@@ -15,7 +15,7 @@ A three-language (Kazakh, Russian, English) personal website, built with an AI-a
 
 | | |
 | --- | --- |
-| Website (HTTPS) | SITE_URL_PENDING |
+| Website (HTTPS) | https://r24b031784.xo.je |
 | Repository | https://github.com/rakhattttt/tsis01-24B031784 |
 | Release | tag `v1.0` |
 | Vibe coding platform | Claude Code (Anthropic), see `ai/` |

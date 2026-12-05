@@ -53,9 +53,10 @@ test.describe('JavaScript disabled', () => {
     await checkEducationPage(page);
   });
 
-  test('T-16 HTML fallback text equals the en dictionary', async ({ page, request }) => {
+  test('T-16 HTML fallback text equals the en dictionary', async ({ page }) => {
     // Load TRANSLATIONS from the served translations.js (works for local and BASE_URL runs).
-    const response = await request.get('/js/translations.js');
+    // page.request shares the page's cookies (needed on the free host, see global-setup.js).
+    const response = await page.request.get('/js/translations.js');
     expect(response.ok(), 'GET /js/translations.js').toBeTruthy();
     const sandbox = { window: {} };
     vm.runInNewContext(await response.text(), sandbox, { filename: 'translations.js' });

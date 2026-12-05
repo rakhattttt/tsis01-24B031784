@@ -1,0 +1,1757 @@
+{
+  "config": {
+    "argv": [
+      "/opt/node22/bin/node",
+      "/home/user/w/tsis01-24B031784/tests/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/home/user/w/tsis01-24B031784/tests/playwright.config.js",
+    "rootDir": "/home/user/w/tsis01-24B031784/tests/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "/home/user/w/tsis01-24B031784/tests/global-setup.js",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/user/w/tsis01-24B031784/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "desktop",
+        "name": "desktop",
+        "testDir": "/home/user/w/tsis01-24B031784/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/home/user/w/tsis01-24B031784/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "/home/user/w/tsis01-24B031784/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "a11y.spec.js",
+      "file": "a11y.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "T-09 AC-09 keyboard: first Tab focuses the skip link, Enter moves focus to main, language buttons work with Tab + Enter",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1723,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:38.391Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2629bfe6b43df460208f-3607f754a9df2edb2bde",
+          "file": "a11y.spec.js",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "T-12 meta: charset utf-8, viewport, non-empty title, img alt and exactly one h1 on every page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2547,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "index.html",
+                      "duration": 1051
+                    },
+                    {
+                      "title": "education.html",
+                      "duration": 245
+                    },
+                    {
+                      "title": "activities.html",
+                      "duration": 421
+                    },
+                    {
+                      "title": "contact.html",
+                      "duration": 417
+                    },
+                    {
+                      "title": "404.html",
+                      "duration": 281
+                    }
+                  ],
+                  "startTime": "2026-12-05T13:36:38.342Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2629bfe6b43df460208f-e5c67fc09dfcb87a9521",
+          "file": "a11y.spec.js",
+          "line": 65,
+          "column": 1
+        },
+        {
+          "title": "T-17 AC-09 mobile menu: after opening it with the keyboard, the next Tab reaches the first nav link",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "The menu button exists only below 760 px.",
+                  "location": {
+                    "file": "/home/user/w/tsis01-24B031784/tests/specs/a11y.spec.js",
+                    "line": 90,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 72,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:40.201Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "The menu button exists only below 760 px.",
+                      "location": {
+                        "file": "/home/user/w/tsis01-24B031784/tests/specs/a11y.spec.js",
+                        "line": 90,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "2629bfe6b43df460208f-f6db4d5852e11a70d137",
+          "file": "a11y.spec.js",
+          "line": 89,
+          "column": 1
+        },
+        {
+          "title": "T-09 AC-09 keyboard: first Tab focuses the skip link, Enter moves focus to main, language buttons work with Tab + Enter",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 984,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:55.598Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2629bfe6b43df460208f-919a6a19f8b7c1c14da5",
+          "file": "a11y.spec.js",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "T-12 meta: charset utf-8, viewport, non-empty title, img alt and exactly one h1 on every page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1919,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "index.html",
+                      "duration": 623
+                    },
+                    {
+                      "title": "education.html",
+                      "duration": 234
+                    },
+                    {
+                      "title": "activities.html",
+                      "duration": 382
+                    },
+                    {
+                      "title": "contact.html",
+                      "duration": 402
+                    },
+                    {
+                      "title": "404.html",
+                      "duration": 226
+                    }
+                  ],
+                  "startTime": "2026-12-05T13:36:56.666Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2629bfe6b43df460208f-3bf49be94ea35be2b993",
+          "file": "a11y.spec.js",
+          "line": 65,
+          "column": 1
+        },
+        {
+          "title": "T-17 AC-09 mobile menu: after opening it with the keyboard, the next Tab reaches the first nav link",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1715,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:57.081Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2629bfe6b43df460208f-3cf7d1e8453816932696",
+          "file": "a11y.spec.js",
+          "line": 89,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "contact.spec.js",
+      "file": "contact.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "T-05 AC-05 empty contact form shows 3 errors with aria-invalid=true; RU switch translates the errors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 661,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:40.285Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c166cd7de27ef1fbe0cc-8b501d09a5bb12cdfcfb",
+          "file": "contact.spec.js",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "T-06 AC-06 valid contact form builds the mailto link; no phone number on any page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2676,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "index.html",
+                      "duration": 562
+                    },
+                    {
+                      "title": "education.html",
+                      "duration": 360
+                    },
+                    {
+                      "title": "activities.html",
+                      "duration": 553
+                    },
+                    {
+                      "title": "contact.html",
+                      "duration": 198
+                    },
+                    {
+                      "title": "404.html",
+                      "duration": 398
+                    }
+                  ],
+                  "startTime": "2026-12-05T13:36:40.958Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c166cd7de27ef1fbe0cc-67c4e386d5a54786f30a",
+          "file": "contact.spec.js",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "T-05 AC-05 empty contact form shows 3 errors with aria-invalid=true; RU switch translates the errors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 577,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:58.594Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c166cd7de27ef1fbe0cc-38b7bfd065b5e5c918a2",
+          "file": "contact.spec.js",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "T-06 AC-06 valid contact form builds the mailto link; no phone number on any page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2724,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "index.html",
+                      "duration": 663
+                    },
+                    {
+                      "title": "education.html",
+                      "duration": 340
+                    },
+                    {
+                      "title": "activities.html",
+                      "duration": 587
+                    },
+                    {
+                      "title": "contact.html",
+                      "duration": 203
+                    },
+                    {
+                      "title": "404.html",
+                      "duration": 360
+                    }
+                  ],
+                  "startTime": "2026-12-05T13:36:58.896Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c166cd7de27ef1fbe0cc-d1cb53c9309981f03fb4",
+          "file": "contact.spec.js",
+          "line": 57,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "content.spec.js",
+      "file": "content.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "T-03 AC-03 education page shows KBTU, Information Systems, Shymkent and at least 4 subjects",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1249,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:40.994Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "be7ddb83b817fe742a09-cb5d19f44a7025e7595d",
+          "file": "content.spec.js",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "T-04 AC-04 activities page: activities and projects are not empty; external links are https with rel=noopener",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "external-links",
+                  "description": "1 external link(s) on activities.html"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 681,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:43.645Z",
+                  "annotations": [
+                    {
+                      "type": "external-links",
+                      "description": "1 external link(s) on activities.html"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "be7ddb83b817fe742a09-cc551685c4b322cf216b",
+          "file": "content.spec.js",
+          "line": 89,
+          "column": 1
+        },
+        {
+          "title": "T-13 data-section: all 8 values exist across the pages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1934,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:44.333Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "be7ddb83b817fe742a09-8d330b00339dc988ef88",
+          "file": "content.spec.js",
+          "line": 123,
+          "column": 1
+        },
+        {
+          "title": "T-03 AC-03 education page shows KBTU, Information Systems, Shymkent and at least 4 subjects",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 905,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:59.180Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "be7ddb83b817fe742a09-62db1701436e5219a35e",
+          "file": "content.spec.js",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "T-04 AC-04 activities page: activities and projects are not empty; external links are https with rel=noopener",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "external-links",
+                  "description": "1 external link(s) on activities.html"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 660,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:37:01.632Z",
+                  "annotations": [
+                    {
+                      "type": "external-links",
+                      "description": "1 external link(s) on activities.html"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "be7ddb83b817fe742a09-84809b8fb8fac6a9d794",
+          "file": "content.spec.js",
+          "line": 89,
+          "column": 1
+        },
+        {
+          "title": "T-13 data-section: all 8 values exist across the pages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1827,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:37:02.300Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "be7ddb83b817fe742a09-aa8fb2727ecd191f1536",
+          "file": "content.spec.js",
+          "line": 123,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "JavaScript disabled",
+          "file": "content.spec.js",
+          "line": 49,
+          "column": 6,
+          "specs": [
+            {
+              "title": "T-03 AC-03 education page shows KBTU, Information Systems, Shymkent and at least 4 subjects (no JavaScript)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 948,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T13:36:42.253Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be7ddb83b817fe742a09-97d1fbb1fb3040d06121",
+              "file": "content.spec.js",
+              "line": 52,
+              "column": 3
+            },
+            {
+              "title": "T-16 HTML fallback text equals the en dictionary",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "data-i18n checked",
+                      "description": "133 element(s) on 5 pages"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 1891,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T13:36:43.209Z",
+                      "annotations": [
+                        {
+                          "type": "data-i18n checked",
+                          "description": "133 element(s) on 5 pages"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be7ddb83b817fe742a09-711ecb7afbba2f20c2ff",
+              "file": "content.spec.js",
+              "line": 56,
+              "column": 3
+            },
+            {
+              "title": "T-03 AC-03 education page shows KBTU, Information Systems, Shymkent and at least 4 subjects (no JavaScript)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile",
+                  "projectName": "mobile",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 764,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T13:37:00.091Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be7ddb83b817fe742a09-d42fb1ce7c2bf9bd5331",
+              "file": "content.spec.js",
+              "line": 52,
+              "column": 3
+            },
+            {
+              "title": "T-16 HTML fallback text equals the en dictionary",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "data-i18n checked",
+                      "description": "133 element(s) on 5 pages"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile",
+                  "projectName": "mobile",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1926,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-05T13:37:00.862Z",
+                      "annotations": [
+                        {
+                          "type": "data-i18n checked",
+                          "description": "133 element(s) on 5 pages"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be7ddb83b817fe742a09-44d2a1565c47fa21e489",
+              "file": "content.spec.js",
+              "line": 56,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "i18n.spec.js",
+      "file": "i18n.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "T-01 AC-01 RU switch on home translates all [data-i18n] text to Cyrillic, sets <html lang>=ru and changes the title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 747,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:45.114Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a353259dd088e7db040-d7b29ebb9997156464c7",
+          "file": "i18n.spec.js",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "T-02 AC-02 KK switch on every main page: language buttons exist, <html lang>=kk, title and navigation are Kazakh",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2452,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "index.html",
+                      "duration": 759
+                    },
+                    {
+                      "title": "education.html",
+                      "duration": 502
+                    },
+                    {
+                      "title": "activities.html",
+                      "duration": 572
+                    },
+                    {
+                      "title": "contact.html",
+                      "duration": 539
+                    }
+                  ],
+                  "startTime": "2026-12-05T13:36:45.871Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a353259dd088e7db040-37a183ee388416f3c28b",
+          "file": "i18n.spec.js",
+          "line": 59,
+          "column": 1
+        },
+        {
+          "title": "T-08 AC-08 KK chosen on home is kept after clicking Education and after reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1513,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:46.278Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a353259dd088e7db040-fa3066fc66b33e15c105",
+          "file": "i18n.spec.js",
+          "line": 99,
+          "column": 1
+        },
+        {
+          "title": "T-10 AC-10 unknown URL returns the 404 page in Russian with a link to Home",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 799,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:47.799Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a353259dd088e7db040-d2260cbdb12b3421085d",
+          "file": "i18n.spec.js",
+          "line": 121,
+          "column": 1
+        },
+        {
+          "title": "T-01 AC-01 RU switch on home translates all [data-i18n] text to Cyrillic, sets <html lang>=ru and changes the title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 729,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:37:02.798Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a353259dd088e7db040-7c90bf5cf1f598b1d7fa",
+          "file": "i18n.spec.js",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "T-02 AC-02 KK switch on every main page: language buttons exist, <html lang>=kk, title and navigation are Kazakh",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2334,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "index.html",
+                      "duration": 750
+                    },
+                    {
+                      "title": "education.html",
+                      "duration": 388
+                    },
+                    {
+                      "title": "activities.html",
+                      "duration": 570
+                    },
+                    {
+                      "title": "contact.html",
+                      "duration": 567
+                    }
+                  ],
+                  "startTime": "2026-12-05T13:37:03.537Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a353259dd088e7db040-ce95ed35de87460a599b",
+          "file": "i18n.spec.js",
+          "line": 59,
+          "column": 1
+        },
+        {
+          "title": "T-08 AC-08 KK chosen on home is kept after clicking Education and after reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1411,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:37:04.139Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a353259dd088e7db040-b2ddbfb2044a41ff3c57",
+          "file": "i18n.spec.js",
+          "line": 99,
+          "column": 1
+        },
+        {
+          "title": "T-10 AC-10 unknown URL returns the 404 page in Russian with a link to Home",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 725,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:37:05.558Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a353259dd088e7db040-11a06dc2d9a05c73f8a8",
+          "file": "i18n.spec.js",
+          "line": 121,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "links.spec.js",
+      "file": "links.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "T-11 links: every internal href and src on the 5 pages returns 200; no http:// URL in any attribute",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "checked-urls",
+                  "description": "16 unique internal URLs"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 8401,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "index.html",
+                      "duration": 5260
+                    },
+                    {
+                      "title": "education.html",
+                      "duration": 565
+                    },
+                    {
+                      "title": "activities.html",
+                      "duration": 785
+                    },
+                    {
+                      "title": "contact.html",
+                      "duration": 1149
+                    },
+                    {
+                      "title": "404.html",
+                      "duration": 568
+                    }
+                  ],
+                  "startTime": "2026-12-05T13:36:48.333Z",
+                  "annotations": [
+                    {
+                      "type": "checked-urls",
+                      "description": "16 unique internal URLs"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8d6e4cd3dc9e4d9d0fa7-381fca20ad40c851c5bb",
+          "file": "links.spec.js",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "T-14 console: no console errors and no failed requests on every page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5194,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "index.html",
+                      "duration": 1387
+                    },
+                    {
+                      "title": "education.html",
+                      "duration": 822
+                    },
+                    {
+                      "title": "activities.html",
+                      "duration": 1037
+                    },
+                    {
+                      "title": "contact.html",
+                      "duration": 1030
+                    },
+                    {
+                      "title": "404.html",
+                      "duration": 835
+                    }
+                  ],
+                  "startTime": "2026-12-05T13:36:48.608Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8d6e4cd3dc9e4d9d0fa7-14a443925b0079802820",
+          "file": "links.spec.js",
+          "line": 65,
+          "column": 1
+        },
+        {
+          "title": "T-11 links: every internal href and src on the 5 pages returns 200; no http:// URL in any attribute",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "checked-urls",
+                  "description": "16 unique internal URLs"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8258,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "index.html",
+                      "duration": 4738
+                    },
+                    {
+                      "title": "education.html",
+                      "duration": 585
+                    },
+                    {
+                      "title": "activities.html",
+                      "duration": 749
+                    },
+                    {
+                      "title": "contact.html",
+                      "duration": 1349
+                    },
+                    {
+                      "title": "404.html",
+                      "duration": 771
+                    }
+                  ],
+                  "startTime": "2026-12-05T13:37:05.880Z",
+                  "annotations": [
+                    {
+                      "type": "checked-urls",
+                      "description": "16 unique internal URLs"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8d6e4cd3dc9e4d9d0fa7-5870bb3cb43155be83cb",
+          "file": "links.spec.js",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "T-14 console: no console errors and no failed requests on every page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5825,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "index.html",
+                      "duration": 1586
+                    },
+                    {
+                      "title": "education.html",
+                      "duration": 1016
+                    },
+                    {
+                      "title": "activities.html",
+                      "duration": 1150
+                    },
+                    {
+                      "title": "contact.html",
+                      "duration": 1100
+                    },
+                    {
+                      "title": "404.html",
+                      "duration": 899
+                    }
+                  ],
+                  "startTime": "2026-12-05T13:37:06.300Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8d6e4cd3dc9e4d9d0fa7-c7eb2dd8dac30c0348e0",
+          "file": "links.spec.js",
+          "line": 65,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "mobile.spec.js",
+      "file": "mobile.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "T-07 AC-07 mobile menu opens with aria-expanded=true and no page scrolls sideways at 375 px (all pages, 3 languages)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "AC-07 is about the 375 px mobile layout; runs only in the \"mobile\" project.",
+                  "location": {
+                    "file": "/home/user/w/tsis01-24B031784/tests/specs/mobile.spec.js",
+                    "line": 12,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 78,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:53.812Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "AC-07 is about the 375 px mobile layout; runs only in the \"mobile\" project.",
+                      "location": {
+                        "file": "/home/user/w/tsis01-24B031784/tests/specs/mobile.spec.js",
+                        "line": 12,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "abb07b11bbd7ad334584-6332aa956152c2a3fa47",
+          "file": "mobile.spec.js",
+          "line": 11,
+          "column": 1
+        },
+        {
+          "title": "T-07 AC-07 mobile menu opens with aria-expanded=true and no page scrolls sideways at 375 px (all pages, 3 languages)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 15268,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "index.html?lang=kk",
+                      "duration": 1351
+                    },
+                    {
+                      "title": "index.html?lang=ru",
+                      "duration": 1203
+                    },
+                    {
+                      "title": "index.html?lang=en",
+                      "duration": 1413
+                    },
+                    {
+                      "title": "education.html?lang=kk",
+                      "duration": 1049
+                    },
+                    {
+                      "title": "education.html?lang=ru",
+                      "duration": 1066
+                    },
+                    {
+                      "title": "education.html?lang=en",
+                      "duration": 1018
+                    },
+                    {
+                      "title": "activities.html?lang=kk",
+                      "duration": 1288
+                    },
+                    {
+                      "title": "activities.html?lang=ru",
+                      "duration": 1245
+                    },
+                    {
+                      "title": "activities.html?lang=en",
+                      "duration": 1237
+                    },
+                    {
+                      "title": "contact.html?lang=kk",
+                      "duration": 1247
+                    },
+                    {
+                      "title": "contact.html?lang=ru",
+                      "duration": 1081
+                    },
+                    {
+                      "title": "contact.html?lang=en",
+                      "duration": 1048
+                    },
+                    {
+                      "title": "404.html?lang=kk",
+                      "duration": 333
+                    },
+                    {
+                      "title": "404.html?lang=ru",
+                      "duration": 316
+                    },
+                    {
+                      "title": "404.html?lang=en",
+                      "duration": 321
+                    }
+                  ],
+                  "startTime": "2026-12-05T13:37:12.133Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "abb07b11bbd7ad334584-c3d6e797a5c44f8ff2d2",
+          "file": "mobile.spec.js",
+          "line": 11,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "security.spec.js",
+      "file": "security.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "T-15 security headers: HTML has content-security-policy and x-content-type-options; http:// redirects to https://",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1377,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:36:53.903Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3efa7971ab9a8dd627a5-c5653c20ed1c1a35c5b0",
+          "file": "security.spec.js",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "T-15 security headers: HTML has content-security-policy and x-content-type-options; http:// redirects to https://",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1243,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-05T13:37:14.147Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3efa7971ab9a8dd627a5-d4bd3361213746a43a71",
+          "file": "security.spec.js",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-05T13:36:36.246Z",
+    "duration": 51213.738000000005,
+    "expected": 34,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

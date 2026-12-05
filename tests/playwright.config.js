@@ -6,9 +6,14 @@ const { defineConfig } = require('@playwright/test');
  * Deployed run: BASE_URL=https://example.com npx playwright test
  */
 const BASE_URL = process.env.BASE_URL;
+const path = require('path');
+// Some networks (for example a corporate or cloud proxy) only allow traffic through HTTPS_PROXY.
+// The browser follows the system settings, but Playwright's API requests need it set explicitly.
+const PROXY = BASE_URL && process.env.HTTPS_PROXY ? { server: process.env.HTTPS_PROXY } : undefined;
 
 module.exports = defineConfig({
   testDir: './specs',
+  globalSetup: require.resolve('./global-setup.js'),
   outputDir: './test-results',
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
@@ -21,6 +26,9 @@ module.exports = defineConfig({
   ],
   use: {
     baseURL: BASE_URL || 'http://localhost:8080',
+    proxy: PROXY,
+    // Hosted runs start with the host's anti-bot cookie (see global-setup.js).
+    storageState: BASE_URL ? path.join(__dirname, 'results', 'host-state.json') : undefined,
     browserName: 'chromium',
     // English browser so that the site starts in its default language (en).
     locale: 'en-US',

@@ -1,0 +1,29 @@
+Checked 2026-12-05T13:39:19.961Z
+desktop index kk: HTTP 200, html lang=kk, title="Rakhat Zhenisbek — жеке сайт", scrollWidth=1280
+desktop index ru: HTTP 200, html lang=ru, title="Rakhat Zhenisbek — личный сайт", scrollWidth=1280
+desktop index en: HTTP 200, html lang=en, title="Rakhat Zhenisbek — personal website", scrollWidth=1280
+desktop education kk: HTTP 200, html lang=kk, title="Білім — Rakhat Zhenisbek", scrollWidth=1280
+desktop education ru: HTTP 200, html lang=ru, title="Образование — Rakhat Zhenisbek", scrollWidth=1280
+desktop education en: HTTP 200, html lang=en, title="Education — Rakhat Zhenisbek", scrollWidth=1280
+desktop activities kk: HTTP 200, html lang=kk, title="Белсенділік және жобалар — Rakhat Zhenisbek", scrollWidth=1280
+desktop activities ru: HTTP 200, html lang=ru, title="Деятельность и проекты — Rakhat Zhenisbek", scrollWidth=1280
+desktop activities en: HTTP 200, html lang=en, title="Activities and projects — Rakhat Zhenisbek", scrollWidth=1280
+desktop contact kk: HTTP 200, html lang=kk, title="Байланыс — Rakhat Zhenisbek", scrollWidth=1280
+desktop contact ru: HTTP 200, html lang=ru, title="Контакты — Rakhat Zhenisbek", scrollWidth=1280
+desktop contact en: HTTP 200, html lang=en, title="Contact — Rakhat Zhenisbek", scrollWidth=1280
+desktop 404: HTTP 404, title="Страница не найдена — Rakhat Zhenisbek"
+desktop cookies set: __test
+mobile index kk: HTTP 200, html lang=kk, title="Rakhat Zhenisbek — жеке сайт", scrollWidth=375
+mobile index ru: HTTP 200, html lang=ru, title="Rakhat Zhenisbek — личный сайт", scrollWidth=375
+mobile index en: HTTP 200, html lang=en, title="Rakhat Zhenisbek — personal website", scrollWidth=375
+mobile education kk: HTTP 200, html lang=kk, title="Білім — Rakhat Zhenisbek", scrollWidth=375
+mobile education ru: HTTP 200, html lang=ru, title="Образование — Rakhat Zhenisbek", scrollWidth=375
+mobile education en: HTTP 200, html lang=en, title="Education — Rakhat Zhenisbek", scrollWidth=375
+mobile activities kk: HTTP 200, html lang=kk, title="Белсенділік және жобалар — Rakhat Zhenisbek", scrollWidth=375
+mobile activities ru: HTTP 200, html lang=ru, title="Деятельность и проекты — Rakhat Zhenisbek", scrollWidth=375
+mobile activities en: HTTP 200, html lang=en, title="Activities and projects — Rakhat Zhenisbek", scrollWidth=375
+mobile contact kk: HTTP 200, html lang=kk, title="Байланыс — Rakhat Zhenisbek", scrollWidth=375
+mobile contact ru: HTTP 200, html lang=ru, title="Контакты — Rakhat Zhenisbek", scrollWidth=375
+mobile contact en: HTTP 200, html lang=en, title="Contact — Rakhat Zhenisbek", scrollWidth=375
+mobile 404: HTTP 404, title="Страница не найдена — Rakhat Zhenisbek"
+mobile cookies set: __test

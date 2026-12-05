@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-All test IDs, the acceptance criterion each one covers and the results are in [`tests.csv`](tests.csv); the source of the automated tests is in `tests/specs/`.
+All test IDs, the acceptance criterion each one covers and the results are in [`tests.csv`](tests.csv): rows `T-xx` are the local run (1 December 2026), rows `H-xx` are the same tests run against the public HTTPS site (5 December 2026). The source of the automated tests is in `tests/specs/`.
 
 ## Traceability
 
@@ -29,7 +29,8 @@ All test IDs, the acceptance criterion each one covers and the results are in [`
 | 1 | after the first test suite (exchange 3) | 25 passed, 5 skipped | `evidence/tests/run1_local_results.json` |
 | 2 | after the debugging fix and the pixel theme (exchanges 4, 5) | 29 passed, 5 skipped | `evidence/tests/run2_after_restyle_results.json` |
 | 3 | after the review fixes (exchange 6) | 32 passed, 4 skipped | `evidence/tests/run3_after_review_fixes_results.json` |
-| 4 | against the hosted HTTPS site | HOSTED_RESULT | `evidence/tests/run4_hosted_results.json` |
+| 4a | against the hosted HTTPS site, 5 December 2026 (first try) | 10 failed: T-03 without JavaScript, T-10, T-11, T-15 and T-16 in both projects (all from defect D-07, a problem of the test harness, not of the site) | console output in `06_deployment.md` |
+| 4b | against the hosted HTTPS site, 5 December 2026, after fixing D-07 | **34 passed, 0 failed, 2 skipped** | `evidence/tests/run4_hosted_results.json` |
 
 Skipped tests are expected: T-07 and T-17 run only in the mobile project, T-15 needs the HTTPS host.
 
@@ -50,6 +51,7 @@ MANUAL_RESULT
 | D-04 | review agent F-03 | Privacy statement said "no cookies", but the free host can set an anti-bot cookie | Statement reworded in kk/ru/en (`c9ee8ba`) | text review; cookie check on the host in `06_deployment.md` |
 | D-05 | review agent F-09 | 404 page marked Home as the current page | `data-page="404"` and a check in `main.js` (`c9ee8ba`) | manual check of the 404 page |
 | D-06 | me, screenshots | First-version placeholders and `name@example.com` recipient | Real content and KBTU address (`95c8ab7`) | T-03, T-06 |
+| D-07 | hosted test run 4a | On the free host 10 test runs failed: InfinityFree answers a new visitor with a JavaScript check (`aes.js`) that sets the cookie `__test`; fresh test contexts, the no-JavaScript tests and API requests (which did not use the network proxy) got the check page instead of the site. The site itself was fine in a normal browser | `tests/global-setup.js` passes the check once like a visitor and every test starts with that cookie; API requests use the proxy | run 4b: 34 passed |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 
