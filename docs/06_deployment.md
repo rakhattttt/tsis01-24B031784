@@ -16,11 +16,11 @@ https://r24b031784.xo.je
 
 ## Release tag
 
-`v1.0` on commit FINAL_SHA (full 40-character SHA: `git rev-parse v1.0`).
+`v1.0`. Its full 40-character commit SHA (`git rev-parse v1.0`) is given in the submission form. A file cannot contain the SHA of the commit it is part of, so it is not written here.
 
 ## Launch date
 
-LAUNCH_DATE
+5 December 2026 (the site went live on InfinityFree; release tag `v1.0` created the same day).
 
 ## Steps
 

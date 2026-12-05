@@ -14,7 +14,7 @@ I did not trust "it works" from any agent. For every change I re-ran the full te
 
 ## Remaining limitations
 
-The tests run only in Chromium, because other browsers could not be downloaded in my environment, so Firefox and Safari were checked by hand. The free host adds a bot check and may set a technical cookie that I do not control. Without JavaScript the site is shown in English only. The contact form depends on the visitor having an e-mail app. Most of my own projects are still not public, so the projects section is small.
+The tests run only in Chromium, because other browsers could not be downloaded in my environment, so other browsers were checked by hand: a friend tested the site in Chrome on an iPhone (which uses Safari's WebKit engine) and in Edge. The free host adds a bot check and may set a technical cookie that I do not control. Without JavaScript the site is shown in English only. The contact form depends on the visitor having an e-mail app. Most of my own projects are still not public, so the projects section is small.
 
 ## Next improvement
 

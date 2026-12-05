@@ -1,4 +1,9 @@
-URL: https://
+URL: https://r24b031784.xo.je
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required (the site has no login)
 Known limitations:
+- Automated tests run in Chromium only; other browsers were checked manually (Chrome on iPhone, which uses WebKit, and Edge).
+- InfinityFree free plan shows a JavaScript bot check to new visitors and may set a technical __test cookie.
+- Without JavaScript the site is shown in English only.
+- The contact form opens the visitor's own e-mail app (mailto:); PHP mail is disabled on the free host, and very long Cyrillic messages may be cut by some mail apps.
+- Most of my own projects (Smart Campus, game prototypes) are not published yet, so they have no public links.

@@ -2,13 +2,15 @@
 
 The course defines five teacher supervision checkpoints. This file records only what really happened. Where a checkpoint was not held with the teacher, it says so, and the self-review I did at that stage is listed instead so that the evidence still shows what was ready.
 
-| # | Checkpoint | Held with the teacher? | Date | What was ready (evidence) |
+None of the five checkpoints was held with the teacher: the teacher did not see or comment on this project before submission. The notes below are my own self-review at each stage, not teacher feedback.
+
+| # | Checkpoint | Held with the teacher? | Stage reached | What was ready (evidence) |
 | --- | --- | --- | --- | --- |
-| 01 | Requirements approval | CHECKPOINT_01 | 2026-12-01 | `01_requirements.md`, `requirements.csv` (13 FR, 8 NFR, 7 US, 10 AC), backlog, public/private classification; commit `b130975` |
-| 02 | Design approval | CHECKPOINT_02 | 2026-12-01 | sitemap, desktop and mobile wireframes, sequence and component diagrams, `03_design.md`; commit `b130975` / `92a0c57` |
-| 03 | Prototype review | CHECKPOINT_03 | 2026-12-01 | first generated version (`docs/evidence/first_output/`), repository structure, risks RK-01 to RK-07; commit `ba1cdef` |
-| 04 | Quality review | CHECKPOINT_04 | 2026-12-01 | traceability (`tests.csv`), test runs, agentic review (`05_ai_review.md`) and fixes |
-| 05 | Launch review | CHECKPOINT_05 | 2026-12-02 | public URL, hosted test run, reflection, demo |
+| 01 | Requirements approval | No, not held | 2026-12-01 | `01_requirements.md`, `requirements.csv` (13 FR, 8 NFR, 7 US, 10 AC), backlog, public/private classification; commit `b130975` |
+| 02 | Design approval | No, not held | 2026-12-01 | sitemap, desktop and mobile wireframes, sequence and component diagrams, `03_design.md`; commit `b130975` / `92a0c57` |
+| 03 | Prototype review | No, not held | 2026-12-01 | first generated version (`docs/evidence/first_output/`), repository structure, risks RK-01 to RK-07; commit `ba1cdef` |
+| 04 | Quality review | No, not held | 2026-12-01 | traceability (`tests.csv`), test runs, agentic review (`05_ai_review.md`) and fixes |
+| 05 | Launch review | No, not held | 2026-12-05 | public URL, hosted test run, reflection, demo |
 
 ## 01 Requirements
 
