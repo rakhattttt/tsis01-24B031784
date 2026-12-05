@@ -39,7 +39,19 @@ Skipped tests are expected: T-07 and T-17 run only in the mobile project, T-15 n
 
 ## Manual user testing
 
-MANUAL_RESULT
+Done on 5 December 2026 on the public site https://r24b031784.xo.je by **another person: a friend of mine who studies at Satbayev University** (name not published). Device: iPhone 17 with Chrome; second browser for M-06: Microsoft Edge on desktop. I gave the tasks from [`manual_test_checklist.md`](manual_test_checklist.md) and wrote down the outcome.
+
+| ID | Task | Result | What happened |
+| --- | --- | --- | --- |
+| M-01 | Open the site on the phone and switch to Kazakh | PASS | worked |
+| M-02 | Find which school I finished | PASS | found on the Education page |
+| M-03 | Switch to Russian and find my hobbies | PASS | worked |
+| M-04 | Send a message, first with empty fields | PASS | the empty form was not sent (errors shown); the filled message in Russian was handed to the mail app |
+| M-05 | Anything hard to read, cut off or overlapping on the phone? | PASS | no problems reported |
+| M-06 | Same site in a second browser (Edge); Kazakh letters | PASS | no problems reported |
+| M-07 | Anything wrong or strange in the Kazakh or Russian text? | PASS | no problems reported |
+
+No new defects were found in the manual test. Limitation: the notes are short because I recorded the outcome per task, not a full think-aloud protocol.
 
 ## Defects and corrections
 
